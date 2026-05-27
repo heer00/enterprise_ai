@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
+data/raw/
+data/parsed/
+data/cleaned/
+
+tokenizer/
+*.log
